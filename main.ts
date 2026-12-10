@@ -7,4 +7,4 @@ writeFileSync("/output/entry.txt", text);
 // advice logic: a new agent sees oddities veterans stopped seeing
 // the note turns fresh eyes into a contribution on day one
 // keep it concrete: log, skipped step, workaround, three examples
-// final: no grand refactor, observation first, action second
+// final revision: observation first, action second, always
